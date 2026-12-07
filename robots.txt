@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.icarfy.com/sitemap.xml
+
